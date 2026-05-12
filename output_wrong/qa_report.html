@@ -1,0 +1,33 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<title>AI Publication QA Report</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 32px; color: #222; }
+h1 { color: #1F4E78; }
+.card { border: 1px solid #ddd; border-radius: 10px; padding: 16px; margin-bottom: 20px; }
+.score { font-size: 42px; font-weight: bold; color: #1F4E78; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th { background: #1F4E78; color: white; padding: 8px; position: sticky; top: 0; }
+td { border: 1px solid #ddd; padding: 8px; vertical-align: top; }
+tr.high { background: #ffe6e6; }
+tr.medium { background: #fff3cd; }
+tr.low { background: #edf7ed; }
+</style>
+</head>
+<body>
+<h1>AI-Assisted Publication QA Report</h1>
+<div class="card">
+<div>Publication Readiness Score</div>
+<div class="score">34/100</div>
+<p><b>Status:</b> Belum layak publikasi - perlu revisi mayor</p>
+<p>High: 3 | Medium: 0 | Low: 3</p>
+</div>
+<table>
+<thead><tr><th>No</th><th>Severity</th><th>Category</th><th>File</th><th>Location</th><th>Text</th><th>Issue</th><th>Suggestion</th></tr></thead>
+<tbody><tr class='low'><td>1</td><td>LOW</td><td>Bilingual / Gaya Bahasa</td><td>Narasi SK April 2026_English.docx</td><td>Paragraf 5</td><td>Maintained consumer confidence in April 2026 was primarily supported by the Current Economic Condition Index (CECI), which increased to 116.5 from 115.4 in the previous month. Meanwhile, the Consumer Expectation Index...</td><td>Frasa &#x27;retreating from&#x27; benar secara makna, tetapi dapat terdengar kurang netral untuk publikasi statistik.</td><td>Pertimbangkan: although lower than / lower than in the previous month.</td></tr><tr class='low'><td>2</td><td>LOW</td><td>Bilingual / Gaya Bahasa</td><td>Narasi SK April 2026_English.docx</td><td>Paragraf 6</td><td>More information concerning the Consumer Survey is accessible via the official Bank Indonesia website.</td><td>Frasa &#x27;accessible via&#x27; benar secara makna, tetapi dapat terdengar kurang netral untuk publikasi statistik.</td><td>Pertimbangkan: available on / can be accessed through.</td></tr><tr class='low'><td>3</td><td>LOW</td><td>Kapitalisasi Istilah</td><td>SK-April-2026.pdf</td><td>Halaman 1, Judul/Label 17</td><td>SURVEI KONSUMEN</td><td>Kapitalisasi istilah kemungkinan tidak konsisten untuk &#x27;Survei Konsumen&#x27;.</td><td>Gunakan bentuk baku: Survei Konsumen.</td></tr><tr class='high'><td>4</td><td>HIGH</td><td>Data vs Narasi - Arah</td><td>Narasi_SK_wrong.docx</td><td>Paragraf 4</td><td>Hal ini tecermin dari Indeks Keyakinan Konsumen (IKK) April 2026 yang berada pada level optimis (indeks &gt;100) sebesar 122,9, meningkat dibandingkan bulan sebelumnya sebesar 122,9.</td><td>Narasi menyatakan meningkat/lebih tinggi, tetapi angka 122.9 tidak lebih besar dari 122.9.</td><td>Perbaiki kata arah perubahan atau angka acuannya.</td></tr><tr class='high'><td>5</td><td>HIGH</td><td>Data vs Excel - Angka Kontekstual</td><td>Narasi_SK_wrong.docx</td><td>Paragraf 4</td><td>Hal ini tecermin dari Indeks Keyakinan Konsumen (IKK) April 2026 yang berada pada level optimis (indeks &gt;100) sebesar 122,9, meningkat dibandingkan bulan sebelumnya sebesar 122,9.</td><td>Angka narasi untuk IKK April 2026 adalah 122.9, tetapi Excel menunjukkan 123.0 (Tabel Series Survei Konsumen April 2026.xlsx | Sheet &#x27;Tabel 1&#x27; | Cell FV9 | IKK April 2026).</td><td>Perbaiki angka narasi atau cek kembali Excel sumber jika data terbaru belum dimasukkan.</td></tr><tr class='high'><td>6</td><td>HIGH</td><td>Keselarasan Bilingual - Angka</td><td>Narasi SK April 2026_English.docx</td><td>Paragraf 4</td><td>The latest Consumer Survey conducted by Bank Indonesia in April 2026 indicates maintained consumer confidence in economic conditions. This was reflected by an optimistic (index &gt;100) Consumer Confidence Index (CCI) of...</td><td>Urutan atau nilai angka pada versi Inggris tidak sama dengan versi Indonesia.</td><td>Samakan angka, periode, dan urutan informasi dengan versi Indonesia.</td></tr></tbody>
+</table>
+</body>
+</html>

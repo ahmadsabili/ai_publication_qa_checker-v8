@@ -1,0 +1,42 @@
+{
+  "id_terms": {
+    "Bank Indonesia": ["BI"],
+    "Survei Konsumen": ["SK"],
+    "Indeks Keyakinan Konsumen": ["IKK"],
+    "Indeks Kondisi Ekonomi Saat Ini": ["IKE"],
+    "Indeks Ekspektasi Konsumen": ["IEK"],
+    "Indeks Ketersediaan Lapangan Kerja": ["IKLK"],
+    "Indeks Pembelian Barang Tahan Lama/Durable Goods": ["IPDG"],
+    "Indeks Penghasilan Saat Ini": ["IPSI"]
+  },
+  "en_terms": {
+    "Consumer Survey": ["CS"],
+    "Consumer Confidence Index": ["CCI"],
+    "Current Economic Condition Index": ["CECI"],
+    "Consumer Expectation Index": ["CEI"],
+    "Current Income Index": ["CII"],
+    "Job Availability Index": ["JAI"],
+    "Durable Goods Purchase Index": ["DGPI"]
+  },
+  "bilingual_map": {
+    "Survei Konsumen": "Consumer Survey",
+    "Keyakinan Konsumen Terjaga": "Consumer Confidence Maintained",
+    "Indeks Keyakinan Konsumen": "Consumer Confidence Index",
+    "IKK": "CCI",
+    "Indeks Kondisi Ekonomi Saat Ini": "Current Economic Condition Index",
+    "IKE": "CECI",
+    "Indeks Ekspektasi Konsumen": "Consumer Expectation Index",
+    "IEK": "CEI",
+    "meningkat": "increased/up/higher",
+    "lebih tinggi": "higher/increased",
+    "lebih rendah": "lower/retreating/down",
+    "terjaga": "maintained",
+    "optimis": "optimistic"
+  },
+  "preferred_en_phrases": {
+    "retreating from": "although lower than / lower than in the previous month",
+    "accessible via": "available on / can be accessed through"
+  },
+  "allowed_id_decimal": ",",
+  "allowed_en_decimal": "."
+}

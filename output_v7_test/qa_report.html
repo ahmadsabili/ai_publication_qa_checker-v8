@@ -1,0 +1,33 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<title>AI Publication QA Report</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 32px; color: #222; }
+h1 { color: #1F4E78; }
+.card { border: 1px solid #ddd; border-radius: 10px; padding: 16px; margin-bottom: 20px; }
+.score { font-size: 42px; font-weight: bold; color: #1F4E78; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th { background: #1F4E78; color: white; padding: 8px; position: sticky; top: 0; }
+td { border: 1px solid #ddd; padding: 8px; vertical-align: top; }
+tr.high { background: #ffe6e6; }
+tr.medium { background: #fff3cd; }
+tr.low { background: #edf7ed; }
+</style>
+</head>
+<body>
+<h1>AI-Assisted Publication QA Report</h1>
+<div class="card">
+<div>Publication Readiness Score</div>
+<div class="score">90/100</div>
+<p><b>Status:</b> Layak publikasi dengan minor edit</p>
+<p>High: 0 | Medium: 0 | Low: 5</p>
+</div>
+<table>
+<thead><tr><th>No</th><th>Severity</th><th>Category</th><th>File</th><th>Location</th><th>Text</th><th>Issue</th><th>Suggestion</th></tr></thead>
+<tbody><tr class='low'><td>1</td><td>LOW</td><td>Bilingual / Gaya Bahasa</td><td>Narasi SK April 2026_English.docx</td><td>Paragraf 5</td><td>Maintained consumer confidence in April 2026 was primarily supported by the Current Economic Condition Index (CECI), which increased to 116.5 from 115.4 in the previous month. Meanwhile, the Consumer Expectation Index...</td><td>Frasa &#x27;retreating from&#x27; benar secara makna, tetapi dapat terdengar kurang netral untuk publikasi statistik.</td><td>Pertimbangkan: although lower than / lower than in the previous month.</td></tr><tr class='low'><td>2</td><td>LOW</td><td>Bilingual / Gaya Bahasa</td><td>Narasi SK April 2026_English.docx</td><td>Paragraf 6</td><td>More information concerning the Consumer Survey is accessible via the official Bank Indonesia website.</td><td>Frasa &#x27;accessible via&#x27; benar secara makna, tetapi dapat terdengar kurang netral untuk publikasi statistik.</td><td>Pertimbangkan: available on / can be accessed through.</td></tr><tr class='low'><td>3</td><td>LOW</td><td>Ketelitian Teks - Kapitalisasi Kalimat</td><td>SK-April-2026.pdf</td><td>Halaman 4, Blok 3</td><td>beberapa kota mengalami peningkatan IEK dengan kenaikan tertinggi di Semarang, Bandar Lampung,</td><td>Ada kalimat yang kemungkinan diawali huruf kecil.</td><td>Cek kapitalisasi awal kalimat setelah titik/tanda tanya/tanda seru.</td></tr><tr class='low'><td>4</td><td>LOW</td><td>PDF OCR - Setup</td><td>SK-April-2026.pdf</td><td>Halaman 9, OCR Warning</td><td>[OCR_WARNING] OCR gagal: Tesseract process timeout</td><td>Program perlu OCR untuk membaca halaman PDF ini, tetapi OCR engine belum tersedia atau gagal dijalankan.</td><td>Install Tesseract OCR dan pastikan command &#x27;tesseract&#x27; bisa dipanggil dari terminal, lalu jalankan ulang program.</td></tr><tr class='low'><td>5</td><td>LOW</td><td>PDF - Keterbacaan Tabel/Grafik</td><td>SK-April-2026.pdf</td><td>Halaman 9</td><td>9 Survei Konsumen Tabel 2 Indeks Keyakinan Konsumen per Kelompok Pengeluaran Responden</td><td>Halaman tabel/grafik PDF belum memiliki cukup angka yang berhasil dibaca setelah ekstraksi teks/OCR.</td><td>Cek halaman PDF secara manual atau tingkatkan kualitas PDF/scan. Jika memakai Windows, pastikan Tesseract OCR terinstall dan tersedia di PATH.</td></tr></tbody>
+</table>
+</body>
+</html>
