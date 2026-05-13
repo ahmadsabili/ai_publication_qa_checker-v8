@@ -9,9 +9,9 @@ from qa_checker.pipeline import run_pipeline
 from qa_checker.checkers import summarize_findings
 from qa_checker.report import publication_status
 
-st.set_page_config(page_title="AI Publication QA Checker", layout="wide")
-st.title("AI-Assisted Publication Quality Checker")
-st.caption("MVP pemeriksa kualitas publikasi statistik: typo/grammar, data vs narasi, bilingual, dan logika penyampaian.")
+st.set_page_config(page_title="CAKRA", layout="wide")
+st.title("CAKRA (Cek Akurasi Konsistensi dan Relevansi datA)")
+# st.caption("MVP pemeriksa kualitas publikasi statistik: typo/grammar, data vs narasi, bilingual, dan logika penyampaian.")
 
 with st.sidebar:
     st.header("Upload File")
