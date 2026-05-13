@@ -19,7 +19,7 @@ with st.sidebar:
     en_docx = st.file_uploader("Narasi Bahasa Inggris (.docx)", type=["docx"])
     pdf = st.file_uploader("Publikasi Final (.pdf)", type=["pdf"])
     xlsx = st.file_uploader("Data Sumber (.xlsx)", type=["xlsx"])
-    run = st.button("Jalankan QA", type="primary")
+    run = st.button("Cek Data", type="primary")
 
 if run:
     if not id_docx:
@@ -62,4 +62,4 @@ if run:
         st.download_button("Download QA Report Excel", data=Path(result["xlsx_report"]).read_bytes(), file_name="qa_report.xlsx")
         st.download_button("Download QA Report HTML", data=Path(result["html_report"]).read_bytes(), file_name="qa_report.html")
 else:
-    st.info("Upload file di sidebar lalu klik Jalankan QA.")
+    st.info("Upload file di sidebar lalu klik Cek Data.")
